@@ -1,0 +1,16 @@
+node_modules
+dist
+.vercel
+.DS_Store
+.env
+.env.local
+
+# local accounts database used by `npm run dev` when MONGODB_URI is not set
+.reviso-dev-db.json
+.reviso-dev-db.json.tmp
+
+# my projects + internship notes: kept off GitHub (see server/routes/private.js)
+server/private/
+
+# update bundles copied over during development
+_to_delete/

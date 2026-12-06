@@ -1,0 +1,12 @@
+# Never upload these when deploying with the Vercel CLI.
+# server/private IS uploaded on purpose: it's git-ignored (so never on GitHub), and on Vercel the
+# server only sends it to the owner's verified account.
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.reviso-dev-db.json
+.reviso-dev-db.json.tmp
+_to_delete
+.DS_Store

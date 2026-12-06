@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/api/v1/:path*", "destination": "/api/accounts?__p=:path*" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ],
+  "functions": {
+    "api/accounts.js": { "includeFiles": "server/private/**" }
+  },
+  "regions": ["bom1"]
+}
